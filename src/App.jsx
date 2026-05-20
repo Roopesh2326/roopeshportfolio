@@ -189,7 +189,7 @@ function AnimatedSection({ children, className = "", delay = 0 }) {
     </div>
   );
 }
-
+//navbar function
 function Navbar({ active }) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
